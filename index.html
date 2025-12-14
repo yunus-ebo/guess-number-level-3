@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>Guess a Number</h1>
+  <div class="container">
+      <label for="dificulty">Choose level</label>
+      <select id="dificulty">
+        <option value="10">Easy (1-10)</option>
+        <option value="50">Medium (1-50)</option>
+        <option value="100">Hard (1-100)</option>
+      </select>
+      <input type="number" id="input">
+      <button type="submit" id="submit">Submit</button>
+      <div id="resultMes"></div>
+      <div id="attemptMes"></div>
+      <div class="progress-container">
+          <div class="progress-bar" id="progressBar"></div>
+      </div>
+      <audio id="incorrectInsert" src="https://assets.mixkit.co/active_storage/sfx/2032/2032.wav"></audio>
+      <audio id="loseSound" src="https://assets.mixkit.co/active_storage/sfx/2027/2027.wav"></audio>
+      <audio id="winSound" src="https://assets.mixkit.co/active_storage/sfx/2016/2016.wav"></audio>
+      <audio id="missionFailed" src="https://assets.mixkit.co/active_storage/sfx/2028/2028.wav"></audio>
+  </div>
+</body>
+</html>
